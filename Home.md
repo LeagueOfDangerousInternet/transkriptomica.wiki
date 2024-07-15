@@ -12,5 +12,5 @@ https://colab.research.google.com/drive/1tar8JL9vAhcP2MsVUwJLvZrSG2hnJ36X?usp=sh
 ДЗ 4
 https://colab.research.google.com/drive/1ls9zvpYnP1uq6UZRUwQp214MumkWCgYE?usp=sharing
 
-ДЗ5
+ДЗ 5
 https://colab.research.google.com/drive/1nfkssYHA566AovZ9EfpjLC-WHkrmFbIr?usp=sharing
