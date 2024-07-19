@@ -1,4 +1,6 @@
 Welcome to the transkriptomica wiki!
+Домашние задания по курсу транскриптомики
+Студент: Воронин Егор Александрович
 
 ДЗ 1
 https://colab.research.google.com/drive/1xWID-b3np1Eb20FVHLNJJkMoOHhJM-RR?usp=sharing
